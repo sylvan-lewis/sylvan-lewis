@@ -1,11 +1,9 @@
-👋 Hey, I’m Sylvan — Associate Software Engineer @ TD Bank Group  
+👋 Hey, I’m Sylvan   
 
 💻 I code full-stack:  
 ⚙️ **Python + Java (Spring Boot)**  
 🎨 **ReactJS + Tailwind CSS**  
 🛢️ **PostgreSQL + MySQL**  
-☁️ **Azure Certified**  
-
 
 ✌️
 
